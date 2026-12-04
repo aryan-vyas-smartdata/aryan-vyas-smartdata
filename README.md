@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer and AI/ML Engineer** with **~3 years of experience** shipping production **MERN / Next.js** applications and **enterprise-scale AI pipelines** at **smartData Enterprises**.
+I'm a **Full Stack Developer and AI/ML Engineer** with **2+ years of experience** shipping production **MERN / Next.js** applications and **enterprise-scale AI pipelines** at **smartData Enterprises**.
 
 I own every layer of a product—from **database schema design, backend APIs, and frontend UI** to **multi-agent AI orchestration, cloud deployment, and security compliance**:
 
