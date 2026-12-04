@@ -6,10 +6,10 @@
   <a href="mailto:aryanvyas@smartdatainc.net">
     <img src="https://img.shields.io/badge/Email-aryanvyas%40smartdatainc.net-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/aryanvyas19">
-    <img src="https://img.shields.io/badge/GitHub-aryanvyas19-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/aryan-vyas-smartdata">
+    <img src="https://img.shields.io/badge/GitHub-aryan--vyas--smartdata-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=aryanvyas19&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=aryan-vyas-smartdata&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
 ---
@@ -150,9 +150,9 @@ I own every layer of a product—from **database schema design, backend APIs, an
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aryanvyas19&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aryan-vyas-smartdata&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aryanvyas19&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aryan-vyas-smartdata&layout=compact&theme=tokyonight)
 
 ---
 
@@ -164,7 +164,7 @@ I own every layer of a product—from **database schema design, backend APIs, an
 - Enterprise SaaS Architecture & Consulting
 - Technical Leadership & Client-Facing Product Delivery
 
-📫 **Reach me at:** [aryanvyas@smartdatainc.net](mailto:aryanvyas@smartdatainc.net) · [github.com/aryanvyas19](https://github.com/aryanvyas19)
+📫 **Reach me at:** [aryanvyas@smartdatainc.net](mailto:aryanvyas@smartdatainc.net) · [github.com/aryan-vyas-smartdata](https://github.com/aryan-vyas-smartdata)
 
 ---
 
