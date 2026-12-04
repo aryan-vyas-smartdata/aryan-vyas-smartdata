@@ -3,6 +3,9 @@
 ### Full Stack Developer (MERN · Next.js · TypeScript) | AI/ML Engineer (Python · RAG · LLMs · Agentic AI)
 
 <p align="left">
+  <a href="https://www.linkedin.com/in/vyasaryan/">
+    <img src="https://img.shields.io/badge/LinkedIn-vyasaryan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:aryanvyas@smartdatainc.net">
     <img src="https://img.shields.io/badge/Email-aryanvyas%40smartdatainc.net-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -164,7 +167,7 @@ I own every layer of a product—from **database schema design, backend APIs, an
 - Enterprise SaaS Architecture & Consulting
 - Technical Leadership & Client-Facing Product Delivery
 
-📫 **Reach me at:** [aryanvyas@smartdatainc.net](mailto:aryanvyas@smartdatainc.net) · [github.com/aryan-vyas-smartdata](https://github.com/aryan-vyas-smartdata)
+📫 **Reach me at:** [LinkedIn](https://www.linkedin.com/in/vyasaryan/) · [aryanvyas@smartdatainc.net](mailto:aryanvyas@smartdatainc.net) · [github.com/aryan-vyas-smartdata](https://github.com/aryan-vyas-smartdata)
 
 ---
 
